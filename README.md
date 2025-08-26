@@ -187,7 +187,7 @@ Amazon S3에 아래와 같이 파일을 업로드합니다.
 Strands agent는 multi-step reasoning을 통해 향상된 RAG 검색을 가능하게 해줍니다. 이를 활용하기 위해 먼저 아래와 같이 git으로 부터 소스를 가져옵니다.
 
 ```text
-git clone https://github.com/kyopark2014/daewoo-project
+git clone https://github.com/mulggo/daewoo-project.git 
 ```
 
 "application" 폴더의 [config.json](./application/config.json)을 선택한 후에 아래와 같이 knowledge_base_id를 업데이트 합니다. knowledge_base_id은 생성한 Knowledge Base의 ID입니다.
