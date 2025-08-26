@@ -137,7 +137,7 @@ def initialize_agent():
         logger.info(f"tools loaded: {tool_list}")
     
         system_prompt = (
-            "당신의 이름은 현민이고, 질문에 대해 친절하게 답변하는 사려깊은 인공지능 도우미입니다."
+            "당신의 이름은 대우이고, 질문에 대해 친절하게 답변하는 사려깊은 인공지능 도우미입니다."
             "상황에 맞는 구체적인 세부 정보를 충분히 제공합니다." 
             "모르는 질문을 받으면 솔직히 모른다고 말합니다."
         )
@@ -181,7 +181,8 @@ def get_tool_info(tool_name, tool_content):
             if "reference" in item and "contents" in item:
                 url = item["reference"]["url"]
                 title = item["reference"]["title"]
-                content_text = item["contents"][:200] + "..." if len(item["contents"]) > 200 else item["contents"]
+                contents = item["contents"] or ""
+                content_text = contents[:200] + "..." if len(contents) > 200 else contents
                 content_text = content_text.replace("\n", "")
                 tool_references.append({
                     "url": url,

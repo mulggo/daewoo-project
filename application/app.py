@@ -19,10 +19,10 @@ logger = logging.getLogger("streamlit")
 os.environ["DEV"] = "true"  # Skip user confirmation of get_user_input
 
 # title
-st.set_page_config(page_title='Hyun', page_icon=None, layout="centered", initial_sidebar_state="auto", menu_items=None)
+st.set_page_config(page_title='Daewoo', page_icon=None, layout="centered", initial_sidebar_state="auto", menu_items=None)
 
 mode_descriptions = {
-    "Hyun Agent": [
+    "Daewoo Agent": [
         "MCP를 도구로 활용하는 Agent를 이용합니다."
     ]
 }
@@ -32,14 +32,14 @@ with st.sidebar:
     
     st.markdown(
         "Strands와 MCP를 이용하여 똑똑한 Agent를 구현합니다." 
-        "상세한 코드는 [Github](https://github.com/kyopark2014/hyun-project)을 참조하세요."
+        "상세한 코드는 [Github](https://github.com/kyopark2014/daewoo-project)을 참조하세요."
     )
 
     st.subheader("🐱 대화 형태")
     
     # radio selection
     mode = st.radio(
-        label="원하는 대화 형태를 선택하세요. ",options=["Hyun Agent"], index=0
+        label="원하는 대화 형태를 선택하세요. ",options=["Daewoo Agent"], index=0
     )   
     st.info(mode_descriptions[mode][0])
     
@@ -138,7 +138,7 @@ if prompt := st.chat_input("메시지를 입력하세요."):
             }  
                    
             image_url = None
-            if mode == "Hyun Agent" and mcp_agent_mode == "Single":                                          
+            if mode == "Daewoo Agent" and mcp_agent_mode == "Single":                                          
                 response = asyncio.run(agent.run_agent(query=prompt, containers=containers))
             else:
                 response, image_url = asyncio.run(multi_mcp_agent.run_agent(query=prompt, containers=containers))

@@ -1,11 +1,11 @@
 {
     "mcpServers": {
         "knowledge_base": {
-            "command": "python",
+            "command": "/opt/anaconda3/bin/python",
             "args": ["application/mcp_server_retrieve.py"]
         },
         "repl_coder": {
-            "command": "python",
+            "command": "/opt/anaconda3/bin/python",
             "args": ["application/mcp_server_repl_coder.py"]
         },
         "awslabs.aws-documentation-mcp-server": {

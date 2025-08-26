@@ -1,4 +1,4 @@
-# Hyun Project
+# Daewoo Project
 
 여기서는 Streamlit과 Knowledge Base를 이용하여 strands agent 기반의 chatbot을 구현합니다. 전체적인 architecture는 아래와 같습니다. MCP server로 Knowledge Base, Code Interpreter를 이용하고 strands agent를 이용해 관련된 문서를 조회하여 답변을 구하고 필요하다면 다이어그램을 그래서 이해를 돕습니다. 여기서 생성된 agent는 streamlit을 이용해 UI를 제공하고 ALB와 CloudFront를 이용하여 안전하게 활용할 수 있습니다.
 
@@ -187,14 +187,14 @@ Amazon S3에 아래와 같이 파일을 업로드합니다.
 Strands agent는 multi-step reasoning을 통해 향상된 RAG 검색을 가능하게 해줍니다. 이를 활용하기 위해 먼저 아래와 같이 git으로 부터 소스를 가져옵니다.
 
 ```text
-git clone https://github.com/kyopark2014/hyun-project
+git clone https://github.com/kyopark2014/daewoo-project
 ```
 
 "application" 폴더의 [config.json](./application/config.json)을 선택한 후에 아래와 같이 knowledge_base_id를 업데이트 합니다. knowledge_base_id은 생성한 Knowledge Base의 ID입니다.
 
 ```java
 {
-    "projectName":"hyun-project",
+    "projectName":"daewoo-project",
     "region":"us-west-2",
     "knowledge_base_id":"O2IGZXMQXO"
  }
